@@ -1,0 +1,3 @@
+# This directory is intentionally kept empty.
+# The MIMIC-CXR dataset and all generated index/results files are excluded from
+# version control via .gitignore. Refer to README.md for setup instructions.
